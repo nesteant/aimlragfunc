@@ -1,0 +1,10 @@
+{
+  "resourceGroup": "rg-rag-function",
+  "functionAppName": "func-rag-ai-app",
+  "storageAccount": "stragfunction123",
+  "location": "eastus",
+  "runtime": "dotnet-isolated",
+  "runtimeVersion": "8",
+  "functionsVersion": "4",
+  "osType": "Linux"
+}

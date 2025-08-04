@@ -1,0 +1,18 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Environment files
+.env
+*.env
+!.env.example
+
+# Local settings
+local.settings.json
+!local.settings.json.example
+
+# Deployment files with sensitive data
+deploy-config.json
+!deploy-config.json.example
